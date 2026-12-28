@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs><linearGradient id="badge" x2="0" y2="1">
+    <stop stop-color="#3fbca7"/><stop offset="1" stop-color="#0b554a"/>
+  </linearGradient></defs>
+  <circle cx="32" cy="33" r="30" opacity=".19"/>
+  <circle cx="32" cy="31" r="30" fill="url(#badge)"/>
+  <g transform="rotate(0 32 31)"><path fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M22 12V17M29 12V17M36 12V17M43 12V17"/></g><g transform="rotate(90 32 31)"><path fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M22 12V17M29 12V17M36 12V17M43 12V17"/></g><g transform="rotate(180 32 31)"><path fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M22 12V17M29 12V17M36 12V17M43 12V17"/></g><g transform="rotate(270 32 31)"><path fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M22 12V17M29 12V17M36 12V17M43 12V17"/></g><path fill="#173f40" d="M17 16H47V46H17Z"/><path fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M32 24V32H24V38M32 32H40V38"/><circle cx="32" cy="24" r="3" fill="white"/><circle cx="24" cy="38" r="3" fill="white"/><circle cx="40" cy="38" r="3" fill="white"/>
+</svg>

@@ -20,3 +20,4 @@ distinct icon themes share the same base.
 
 - Zen Browser and OpenAI glyphs via [Simple Icons](https://simpleicons.org/) (CC0), adapted to La Capitaine Linux colours. Trademarks belong to their respective owners.
 - Kitty terminal illustration created for La Capitaine Linux.
+- OBS Studio, FontForge and Vulkan marks via [Simple Icons](https://simpleicons.org/) (CC0). All trademarks belong to their respective owners.

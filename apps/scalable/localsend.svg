@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs><linearGradient id="badge" x2="0" y2="1">
+    <stop stop-color="#21c8b7"/><stop offset="1" stop-color="#036566"/>
+  </linearGradient></defs>
+  <circle cx="32" cy="33" r="30" opacity=".19"/>
+  <circle cx="32" cy="31" r="30" fill="url(#badge)"/>
+  <circle cx="32" cy="31" r="11" fill="white"/><g transform="rotate(0 32 31)"><path fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" d="M27 12Q32 10.8 37 12"/></g><g transform="rotate(45 32 31)"><path fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" d="M27 12Q32 10.8 37 12"/></g><g transform="rotate(90 32 31)"><path fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" d="M27 12Q32 10.8 37 12"/></g><g transform="rotate(135 32 31)"><path fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" d="M27 12Q32 10.8 37 12"/></g><g transform="rotate(180 32 31)"><path fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" d="M27 12Q32 10.8 37 12"/></g><g transform="rotate(225 32 31)"><path fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" d="M27 12Q32 10.8 37 12"/></g><g transform="rotate(270 32 31)"><path fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" d="M27 12Q32 10.8 37 12"/></g><g transform="rotate(315 32 31)"><path fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" d="M27 12Q32 10.8 37 12"/></g>
+</svg>

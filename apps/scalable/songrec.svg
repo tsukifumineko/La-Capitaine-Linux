@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs><linearGradient id="badge" x2="0" y2="1">
+    <stop stop-color="#ffffff"/><stop offset="1" stop-color="#d3d9ea"/>
+  </linearGradient></defs>
+  <circle cx="32" cy="33" r="30" opacity=".19"/>
+  <circle cx="32" cy="31" r="30" fill="url(#badge)"/>
+  <circle cx="32" cy="31" r="21" fill="#b3c4cf"/><path fill="#e7faf7" d="M32 31L17 17Q23 10 32 10ZM32 31L47 45Q41 52 32 52Z"/><circle cx="32" cy="31" r="7" fill="white"/><circle cx="27" cy="40" r="7" fill="#078a78"/><path fill="#078a78" d="M30 40V15L44 19V26L35 23V40Z"/>
+</svg>

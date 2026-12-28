@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs><linearGradient id="badge" x2="0" y2="1">
+    <stop stop-color="#ffbd64"/><stop offset="1" stop-color="#dc4e1b"/>
+  </linearGradient></defs>
+  <circle cx="32" cy="33" r="30" opacity=".19"/>
+  <circle cx="32" cy="31" r="30" fill="url(#badge)"/>
+  <g transform="rotate(0 32 31)"><path fill="white" d="M28 10H36V18H28Z"/></g><g transform="rotate(45 32 31)"><path fill="white" d="M28 10H36V18H28Z"/></g><g transform="rotate(90 32 31)"><path fill="white" d="M28 10H36V18H28Z"/></g><g transform="rotate(135 32 31)"><path fill="white" d="M28 10H36V18H28Z"/></g><g transform="rotate(180 32 31)"><path fill="white" d="M28 10H36V18H28Z"/></g><g transform="rotate(225 32 31)"><path fill="white" d="M28 10H36V18H28Z"/></g><g transform="rotate(270 32 31)"><path fill="white" d="M28 10H36V18H28Z"/></g><g transform="rotate(315 32 31)"><path fill="white" d="M28 10H36V18H28Z"/></g><circle cx="32" cy="31" r="16" fill="white"/><circle cx="32" cy="31" r="12" fill="#e76a2a"/><path fill="none" stroke="white" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" d="M27 24V38M27 31H35V26M35 31V36"/><circle cx="35" cy="26" r="2.4" fill="white"/><circle cx="35" cy="36" r="2.4" fill="white"/>
+</svg>

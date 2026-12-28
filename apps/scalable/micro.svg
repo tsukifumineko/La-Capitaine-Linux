@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs><linearGradient id="badge" x2="0" y2="1">
+    <stop stop-color="#5661dc"/><stop offset="1" stop-color="#191960"/>
+  </linearGradient></defs>
+  <circle cx="32" cy="33" r="30" opacity=".19"/>
+  <circle cx="32" cy="31" r="30" fill="url(#badge)"/>
+  <path fill="none" stroke="white" stroke-width="4" stroke-linejoin="round" stroke-linecap="round" d="M15 49L25 16L20 34C17 46 32 41 36 30L41 16L36 33C33 45 45 42 48 33"/>
+</svg>
