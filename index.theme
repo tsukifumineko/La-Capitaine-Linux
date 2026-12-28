@@ -1,8 +1,8 @@
 [Icon Theme]
-Name=La Capitaine Linux Linux
+Name=La Capitaine Linux Light
 Comment=Linux desktop icons with classic folders and neutral system symbols
-Inherits=breeze,elementary,gnome,deepin,Adwaita,hicolor,Adwaita,hicolor
-Directories=actions/symbolic,actions/22x22,animations/22x22,apps/scalable,apps/symbolic,devices/symbolic,devices/scalable,emblems/scalable,emblems/symbolic,emotes/scalable,mimetypes/scalable,mimetypes/symbolic,places/16x16,places/scalable,places/symbolic,panel/16,panel/24,status/scalable,status/symbolic
+Inherits=breeze,elementary,gnome,deepin,Adwaita,hicolor
+Directories=actions/symbolic,actions/22x22,animations/22x22,apps/scalable,apps/symbolic,devices/symbolic,devices/scalable,emblems/scalable,emblems/symbolic,emotes/scalable,emotes/symbolic,mimetypes/scalable,mimetypes/symbolic,places/16x16,places/scalable,places/symbolic,panel/16,panel/24,status/scalable,status/symbolic
 
 FollowsColorScheme=true
 
