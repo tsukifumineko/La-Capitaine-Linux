@@ -15,3 +15,8 @@
 La Capitaine was forked from El General Gnome in the Autumn of 2015;
 this project diverged from that base before Antu existed, and these two
 distinct icon themes share the same base.
+
+### Additional application marks
+
+- Zen Browser and OpenAI glyphs via [Simple Icons](https://simpleicons.org/) (CC0), adapted to La Capitaine Linux colours. Trademarks belong to their respective owners.
+- Kitty terminal illustration created for La Capitaine Linux.

@@ -2,6 +2,11 @@
 
 ![Значки приложений](preview.png)
 
+![Zen Browser](apps/scalable/zen-browser.svg) ![ChatGPT](apps/scalable/chatgpt.svg) ![Kitty](apps/scalable/kitty.svg)
+
+Zen Browser · ChatGPT · Kitty
+
+
 Вариант [La Capitaine](https://github.com/keeferrourke/la-capitaine-icon-theme/tree/8370e7c8f1fbbfdb66f08a325a6c1cd8b932afb3) для Linux. Обычная синяя папка для файловых менеджеров, красная для запуска с правами root. Файлы SVG и относительные ссылки уже готовы к установке.
 
 ## Установка

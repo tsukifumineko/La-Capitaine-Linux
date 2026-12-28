@@ -1,1 +1,13 @@
-utilities-terminal.svg
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="cat" x2="0" y2="1"><stop stop-color="#FFDD43"/><stop offset="1" stop-color="#FFB500"/></linearGradient>
+    <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#303541"/><stop offset="1" stop-color="#171A21"/></linearGradient>
+  </defs>
+  <rect x="3" y="5" width="58" height="57" rx="8" fill="#101321" opacity=".28"/>
+  <rect x="3" y="3" width="58" height="57" rx="8" fill="url(#screen)"/>
+  <path fill="#647389" d="M3 12v-1a8 8 0 0 1 8-8h42a8 8 0 0 1 8 8v1Z"/>
+  <g fill="#EEF4FF"><circle cx="11" cy="7.5" r="1.8"/><circle cx="17" cy="7.5" r="1.8"/></g>
+  <path fill="url(#cat)" d="M16 16l9 8h14l9-8 2 17c0 8-8 13-18 13s-18-5-18-13Z"/>
+  <g fill="#20232B"><ellipse cx="24.5" cy="33" rx="2.2" ry="3.3"/><ellipse cx="39.5" cy="33" rx="2.2" ry="3.3"/><path d="M29 36h6l-3 4Z"/></g>
+  <path d="m25 49 5 3-5 3m8 0h7" fill="none" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"/>
+</svg>
