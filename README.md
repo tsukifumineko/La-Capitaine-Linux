@@ -4,7 +4,7 @@
 
 ## Новые значки
 
-![30 новых значков приложений с подписями](gallery/new.png)
+![30 новых значков приложений с подписями](gallery/dark-2a3dbf2/new.png)
 
 ## Все значки
 
@@ -13,118 +13,118 @@
 <details>
 <summary>Приложения · 920</summary>
 
-![Приложения 1–120](gallery/01.webp)
+![Приложения 1–120](gallery/dark-2a3dbf2/01.webp)
 
-![Приложения 121–240](gallery/02.webp)
+![Приложения 121–240](gallery/dark-2a3dbf2/02.webp)
 
-![Приложения 241–360](gallery/03.webp)
+![Приложения 241–360](gallery/dark-2a3dbf2/03.webp)
 
-![Приложения 361–480](gallery/04.webp)
+![Приложения 361–480](gallery/dark-2a3dbf2/04.webp)
 
-![Приложения 481–600](gallery/05.webp)
+![Приложения 481–600](gallery/dark-2a3dbf2/05.webp)
 
-![Приложения 601–720](gallery/06.webp)
+![Приложения 601–720](gallery/dark-2a3dbf2/06.webp)
 
-![Приложения 721–840](gallery/07.webp)
+![Приложения 721–840](gallery/dark-2a3dbf2/07.webp)
 
-![Приложения 841–920](gallery/08.webp)
+![Приложения 841–920](gallery/dark-2a3dbf2/08.webp)
 
 </details>
 
 <details>
 <summary>Папки и места · 176</summary>
 
-![Папки и места 1–90](gallery/09.webp)
+![Папки и места 1–90](gallery/dark-2a3dbf2/09.webp)
 
-![Папки и места 91–176](gallery/10.webp)
+![Папки и места 91–176](gallery/dark-2a3dbf2/10.webp)
 
 </details>
 
 <details>
 <summary>Устройства · 105</summary>
 
-![Устройства 1–105](gallery/11.webp)
+![Устройства 1–105](gallery/dark-2a3dbf2/11.webp)
 
 </details>
 
 <details>
 <summary>Типы файлов · 220</summary>
 
-![Типы файлов 1–114](gallery/12.webp)
+![Типы файлов 1–114](gallery/dark-2a3dbf2/12.webp)
 
-![Типы файлов 115–220](gallery/13.webp)
+![Типы файлов 115–220](gallery/dark-2a3dbf2/13.webp)
 
 </details>
 
 <details>
 <summary>Действия · 872</summary>
 
-![Действия 1–114](gallery/14.webp)
+![Действия 1–114](gallery/dark-2a3dbf2/14.webp)
 
-![Действия 115–228](gallery/15.webp)
+![Действия 115–228](gallery/dark-2a3dbf2/15.webp)
 
-![Действия 229–342](gallery/16.webp)
+![Действия 229–342](gallery/dark-2a3dbf2/16.webp)
 
-![Действия 343–456](gallery/17.webp)
+![Действия 343–456](gallery/dark-2a3dbf2/17.webp)
 
-![Действия 457–570](gallery/18.webp)
+![Действия 457–570](gallery/dark-2a3dbf2/18.webp)
 
-![Действия 571–684](gallery/19.webp)
+![Действия 571–684](gallery/dark-2a3dbf2/19.webp)
 
-![Действия 685–798](gallery/20.webp)
+![Действия 685–798](gallery/dark-2a3dbf2/20.webp)
 
-![Действия 799–872](gallery/21.webp)
+![Действия 799–872](gallery/dark-2a3dbf2/21.webp)
 
 </details>
 
 <details>
 <summary>Панель · 599</summary>
 
-![Панель 1–90](gallery/22.webp)
+![Панель 1–90](gallery/dark-2a3dbf2/22.webp)
 
-![Панель 91–180](gallery/23.webp)
+![Панель 91–180](gallery/dark-2a3dbf2/23.webp)
 
-![Панель 181–270](gallery/24.webp)
+![Панель 181–270](gallery/dark-2a3dbf2/24.webp)
 
-![Панель 271–360](gallery/25.webp)
+![Панель 271–360](gallery/dark-2a3dbf2/25.webp)
 
-![Панель 361–450](gallery/26.webp)
+![Панель 361–450](gallery/dark-2a3dbf2/26.webp)
 
-![Панель 451–540](gallery/27.webp)
+![Панель 451–540](gallery/dark-2a3dbf2/27.webp)
 
-![Панель 541–599](gallery/28.webp)
+![Панель 541–599](gallery/dark-2a3dbf2/28.webp)
 
 </details>
 
 <details>
 <summary>Состояния · 218</summary>
 
-![Состояния 1–78](gallery/29.webp)
+![Состояния 1–78](gallery/dark-2a3dbf2/29.webp)
 
-![Состояния 79–156](gallery/30.webp)
+![Состояния 79–156](gallery/dark-2a3dbf2/30.webp)
 
-![Состояния 157–218](gallery/31.webp)
+![Состояния 157–218](gallery/dark-2a3dbf2/31.webp)
 
 </details>
 
 <details>
 <summary>Эмблемы · 41</summary>
 
-![Эмблемы 1–41](gallery/32.webp)
+![Эмблемы 1–41](gallery/dark-2a3dbf2/32.webp)
 
 </details>
 
 <details>
 <summary>Эмоции · 55</summary>
 
-![Эмоции 1–55](gallery/33.webp)
+![Эмоции 1–55](gallery/dark-2a3dbf2/33.webp)
 
 </details>
 
 <details>
 <summary>Анимации · 12</summary>
 
-![Анимации 1–12](gallery/34.webp)
+![Анимации 1–12](gallery/dark-2a3dbf2/34.webp)
 
 </details>
 
