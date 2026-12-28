@@ -1,21 +1,135 @@
 # La Capitaine Linux
 
-![Значки приложений](preview.png)
+Вариант [La Capitaine](https://github.com/keeferrourke/la-capitaine-icon-theme/tree/8370e7c8f1fbbfdb66f08a325a6c1cd8b932afb3) для Linux. Обычная синяя папка для файловых менеджеров, красная для запуска с правами root. Файлы SVG и относительные ссылки уже готовы к установке.
 
-![Zen Browser](apps/scalable/zen-browser.svg) ![ChatGPT](apps/scalable/chatgpt.svg) ![Kitty](apps/scalable/kitty.svg)
+## Новые значки
 
-Zen Browser · ChatGPT · Kitty
+![30 новых значков приложений с подписями](gallery/new.png)
 
-<img src="apps/scalable/r2modman.svg" alt="r2modman" title="r2modman" width="56"> <img src="apps/scalable/happ.svg" alt="Happ" title="Happ" width="56"> <img src="apps/scalable/obs.svg" alt="OBS Studio" title="OBS Studio" width="56"> <img src="apps/scalable/sober.svg" alt="Sober" title="Sober" width="56"> <img src="apps/scalable/wordcraft.svg" alt="WordCraft" title="WordCraft" width="56"> <img src="apps/scalable/gridcraft.svg" alt="GridCraft" title="GridCraft" width="56"><br>
-<img src="apps/scalable/deckcraft.svg" alt="DeckCraft" title="DeckCraft" width="56"> <img src="apps/scalable/btop.svg" alt="btop++" title="btop++" width="56"> <img src="apps/scalable/btrfs-assistant.svg" alt="Btrfs Assistant" title="Btrfs Assistant" width="56"> <img src="apps/scalable/cachyos-hello.svg" alt="CachyOS Hello" title="CachyOS Hello" width="56"> <img src="apps/scalable/cachyos-packageinstaller.svg" alt="CachyOS Package Installer" title="CachyOS Package Installer" width="56"> <img src="apps/scalable/cachyos-kernel-manager.svg" alt="CachyOS Kernel Manager" title="CachyOS Kernel Manager" width="56"><br>
-<img src="apps/scalable/steam_icon_548430.svg" alt="Deep Rock Galactic" title="Deep Rock Galactic" width="56"> <img src="apps/scalable/easyeffects.svg" alt="Easy Effects" title="Easy Effects" width="56"> <img src="apps/scalable/fontforge.svg" alt="FontForge" title="FontForge" width="56"> <img src="apps/scalable/goverlay.svg" alt="GOverlay" title="GOverlay" width="56"> <img src="apps/scalable/hwloc.svg" alt="Hardware Locality" title="Hardware Locality" width="56"> <img src="apps/scalable/heroic.svg" alt="Heroic" title="Heroic" width="56"><br>
-<img src="apps/scalable/faugus-launcher.svg" alt="Faugus" title="Faugus" width="56"> <img src="apps/scalable/lact.svg" alt="LACT" title="LACT" width="56"> <img src="apps/scalable/limine-snapper-sync.svg" alt="Limine Snapper Sync" title="Limine Snapper Sync" width="56"> <img src="apps/scalable/localsend.svg" alt="LocalSend" title="LocalSend" width="56"> <img src="apps/scalable/micro.svg" alt="Micro" title="Micro" width="56"> <img src="apps/scalable/missioncenter.svg" alt="Mission Center" title="Mission Center" width="56"><br>
-<img src="apps/scalable/nvtop.svg" alt="nvtop" title="nvtop" width="56"> <img src="apps/scalable/steam_icon_3527290.svg" alt="PEAK" title="PEAK" width="56"> <img src="apps/scalable/protontricks.svg" alt="Protontricks" title="Protontricks" width="56"> <img src="apps/scalable/songrec.svg" alt="SongRec" title="SongRec" width="56"> <img src="apps/scalable/vkcube.svg" alt="Vulkan Cube" title="Vulkan Cube" width="56"> <img src="apps/scalable/vulkaninfo.svg" alt="Vulkan Info" title="Vulkan Info" width="56"><br>
+## Все значки
+
+Раскройте раздел и нажмите на лист, чтобы увеличить его. Внутри каждого раздела одинаковые изображения объединены под одним именем. Светлые и тёмные варианты показаны на контрастном фоне. Подписи обозначают приложения или имена значков в теме.
+
+<details>
+<summary>Приложения · 920</summary>
+
+![Приложения 1–160](gallery/01.webp)
+
+![Приложения 161–320](gallery/02.webp)
+
+![Приложения 321–480](gallery/03.webp)
+
+![Приложения 481–640](gallery/04.webp)
+
+![Приложения 641–800](gallery/05.webp)
+
+![Приложения 801–920](gallery/06.webp)
+
+</details>
+
+<details>
+<summary>Папки и места · 226</summary>
+
+![Папки и места 1–160](gallery/07.webp)
+
+![Папки и места 161–226](gallery/08.webp)
+
+</details>
+
+<details>
+<summary>Устройства · 117</summary>
+
+![Устройства 1–117](gallery/09.webp)
+
+</details>
+
+<details>
+<summary>Типы файлов · 220</summary>
+
+![Типы файлов 1–160](gallery/10.webp)
+
+![Типы файлов 161–220](gallery/11.webp)
+
+</details>
+
+<details>
+<summary>Действия · 1475</summary>
+
+![Действия 1–160](gallery/12.webp)
+
+![Действия 161–320](gallery/13.webp)
+
+![Действия 321–480](gallery/14.webp)
+
+![Действия 481–640](gallery/15.webp)
+
+![Действия 641–800](gallery/16.webp)
+
+![Действия 801–960](gallery/17.webp)
+
+![Действия 961–1120](gallery/18.webp)
+
+![Действия 1121–1280](gallery/19.webp)
+
+![Действия 1281–1440](gallery/20.webp)
+
+![Действия 1441–1475](gallery/21.webp)
+
+</details>
+
+<details>
+<summary>Панель · 1172</summary>
+
+![Панель 1–160](gallery/22.webp)
+
+![Панель 161–320](gallery/23.webp)
+
+![Панель 321–480](gallery/24.webp)
+
+![Панель 481–640](gallery/25.webp)
+
+![Панель 641–800](gallery/26.webp)
+
+![Панель 801–960](gallery/27.webp)
+
+![Панель 961–1120](gallery/28.webp)
+
+![Панель 1121–1172](gallery/29.webp)
+
+</details>
+
+<details>
+<summary>Состояния · 252</summary>
+
+![Состояния 1–160](gallery/30.webp)
+
+![Состояния 161–252](gallery/31.webp)
+
+</details>
+
+<details>
+<summary>Эмблемы · 41</summary>
+
+![Эмблемы 1–41](gallery/32.webp)
+
+</details>
+
+<details>
+<summary>Эмоции · 55</summary>
+
+![Эмоции 1–55](gallery/33.webp)
+
+</details>
+
+<details>
+<summary>Анимации · 12</summary>
+
+![Анимации 1–12](gallery/34.webp)
+
+</details>
 
 Если ярлык использует абсолютный путь к картинке, тема не сможет заменить её автоматически. В локальной копии файла `.desktop` укажите имя без расширения, например `Icon=wordcraft`, `Icon=gridcraft` или `Icon=deckcraft`.
 
-
-Вариант [La Capitaine](https://github.com/keeferrourke/la-capitaine-icon-theme/tree/8370e7c8f1fbbfdb66f08a325a6c1cd8b932afb3) для Linux. Обычная синяя папка для файловых менеджеров, красная для запуска с правами root. Файлы SVG и относительные ссылки уже готовы к установке.
 
 ## Установка
 
